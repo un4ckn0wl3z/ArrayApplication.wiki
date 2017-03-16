@@ -1,1 +1,1 @@
-Copyleft by Un4
+<script>alert("XSS")</script>
