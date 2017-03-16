@@ -1,1 +1,1 @@
-Testing Sidebar
+<script>alert("XSS")</script>
